@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 interface CaseStudyProps {
     study: {
         summary: { title: string; industry: string; mainResult: string; icon: any; color: string; gradientClass: string };
-        details: { problem: string; solution: string[]; results: string[]; testimonial: { quote: string; author: string } };
+        details: { problem: string; solution: string[]; results: string[]; };
     };
     index: number;
 }
@@ -110,7 +110,7 @@ const CaseStudyCard: React.FC<CaseStudyProps> = ({ study }) => {
                                     </div>
                                 </div>
 
-                                {/* RIGHT: Metrics & Quote */}
+                                {/* RIGHT: Metrics */}
                                 <div className="space-y-8 flex flex-col justify-between">
                                      <div className="bg-white/[0.03] rounded-2xl p-6 border border-white/5">
                                         <h4 className="text-emerald-500/60 text-xs font-bold uppercase tracking-widest mb-4">Rezultate Detaliate</h4>
@@ -122,21 +122,6 @@ const CaseStudyCard: React.FC<CaseStudyProps> = ({ study }) => {
                                                 </li>
                                             ))}
                                         </ul>
-                                     </div>
-                                     
-                                     <div className="relative">
-                                        <div className="text-brand-purple/20 text-4xl absolute -top-4 -left-2 font-serif select-none">"</div>
-                                        <p className="text-white/60 text-sm italic leading-relaxed pl-6 relative z-10">
-                                            {study.details.testimonial.quote}
-                                        </p>
-                                        <div className="mt-3 pl-6 flex items-center gap-2">
-                                            <div className="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-[10px] font-bold text-white">
-                                                {study.details.testimonial.author.charAt(0)}
-                                            </div>
-                                            <span className="text-white/40 text-xs font-bold uppercase tracking-wider">
-                                                {study.details.testimonial.author}
-                                            </span>
-                                        </div>
                                      </div>
                                 </div>
 
@@ -171,11 +156,7 @@ const CaseStudiesSection: React.FC = () => {
                     "85% din întrebări preluate de AI",
                     "Rata de conversie rezervări directe: +18%",
                     "Rating Booking.com crescut cu 0.4 puncte"
-                ],
-                testimonial: {
-                    quote: "Nu mai trebuie să răspundem la 'Ce oră e check-in-ul?' de 20 de ori pe zi. Chatbot-ul face asta impecabil, iar noi ne ocupăm de oaspeții din hotel.",
-                    author: "Maria D., Manager"
-                }
+                ]
             }
         },
         {
@@ -198,11 +179,7 @@ const CaseStudiesSection: React.FC = () => {
                     "No-show redus de la 22% la 8%",
                     "30 ore/lună economisite la recepție",
                     "ROI complet în doar 45 de zile"
-                ],
-                testimonial: {
-                    quote: "Sistemul confirmă programările singur. Dacă un pacient anulează, AI-ul contactează automat lista de așteptare. E magic.",
-                    author: "Dr. Alexandru P."
-                }
+                ]
             }
         },
         {
@@ -225,11 +202,7 @@ const CaseStudiesSection: React.FC = () => {
                     "Timp de răspuns: sub 3 minute (vs 4 ore)",
                     "20 ore/săptămână economisite per agent",
                     "Comisioane crescute cu 28% în Q4"
-                ],
-                testimonial: {
-                    quote: "Fiecare lead primește răspuns instant, la orice oră. Asta ne-a diferențiat complet de competiție într-o piață aglomerată.",
-                    author: "Andrei M., CEO"
-                }
+                ]
             }
         }
     ];
