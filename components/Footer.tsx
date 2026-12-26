@@ -1,5 +1,5 @@
 import React from 'react';
-import { Linkedin, Mail } from 'lucide-react';
+import { Linkedin } from 'lucide-react';
 
 const Footer: React.FC = () => {
   return (
@@ -50,18 +50,21 @@ const Footer: React.FC = () => {
             <div className="flex flex-col gap-4">
                 <h4 className="text-white font-semibold mb-2">Contact</h4>
                 <div className="flex flex-col gap-4">
-                    <a href="mailto:sergiu@iterio.ro" className="flex items-center gap-2 text-white/60 text-sm hover:text-white transition-colors">
-                        <Mail size={16} />
-                        sergiu@iterio.ro
-                    </a>
                     <a href="https://www.linkedin.com/company/iterio-ai" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-white/60 text-sm hover:text-white transition-colors">
                         <Linkedin size={16} />
                         LinkedIn
                     </a>
-                    <span className="text-white/60 text-sm">Cluj-Napoca, Romania</span>
                 </div>
             </div>
 
+        </div>
+
+        {/* Company details: must match the company register exactly */}
+        <div className="mb-8 flex flex-col gap-1 text-white/60 text-sm leading-relaxed">
+            <p>ITERIO S.R.L. · CUI 47651331 · Nr. Reg. Com. J2023000190012</p>
+            <p>Sediu social: Str. Digului nr. 7A, Recepție, Ocna Mureș, 515700, jud. Alba, România</p>
+            <p>Capital social: 200 lei</p>
+            <p>E-mail: <a href="mailto:sergiu@iterio.ro" className="inline-block py-1 underline underline-offset-4 decoration-white/30 hover:text-white transition-colors">sergiu@iterio.ro</a> · Telefon: <a href="tel:+40757407227" className="inline-block py-1 underline underline-offset-4 decoration-white/30 hover:text-white transition-colors">+40 757 407 227</a></p>
         </div>
 
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 pt-8 border-t border-white/5">
