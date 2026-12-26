@@ -9,7 +9,6 @@ import ServicesSection from './components/ServicesSection';
 import ProcessSection from './components/ProcessSection';
 import CaseStudiesSection from './components/CaseStudiesSection';
 import WhyUsSection from './components/WhyUsSection';
-import TestimonialsSection from './components/TestimonialsSection';
 import Guarantee from './components/Guarantee';
 import FAQ from './components/FAQ';
 import FinalCTA from './components/FinalCTA';
@@ -37,7 +36,6 @@ const App: React.FC = () => {
         <ProcessSection />
         <CaseStudiesSection />
         <WhyUsSection />
-        <TestimonialsSection />
         
         {/* Closing Phase */}
         <Guarantee />
